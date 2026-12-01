@@ -2,9 +2,9 @@
   "schema": 1,
   "channel": "beta",
   "version": "0.9.1",
-  "publishedAt": "2026-12-01T14:52:38.5425002+00:00",
+  "publishedAt": "2026-12-01T15:02:31.0605568+00:00",
   "minLauncherVersion": "1.0.0",
   "manifestUrl": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1/manifest.json",
-  "manifestSha256": "c3b02cad22360e6b834ee3ac116cb58325cb89b8eb996b44269a93c784bf91ff",
-  "manifestSize": 36590
+  "manifestSha256": "fad00b28d4c63ce3274259715dfe92f6d6ef75daf8f6f3526203acf3bf3aaba0",
+  "manifestSize": 66117
 }
