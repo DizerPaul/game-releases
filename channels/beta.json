@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "0.9.1",
-  "publishedAt": "2026-12-01T15:02:31.0605568+00:00",
+  "version": "0.9.1-coop.202612042208",
+  "publishedAt": "2026-12-04T15:12:03.0136992+00:00",
   "minLauncherVersion": "1.0.0",
-  "manifestUrl": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1/manifest.json",
-  "manifestSha256": "fad00b28d4c63ce3274259715dfe92f6d6ef75daf8f6f3526203acf3bf3aaba0",
-  "manifestSize": 66117
+  "manifestUrl": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612042208/manifest.json",
+  "manifestSha256": "8c9e3462d6b53aa9d6578f751dccf0d27123ac54b80bd443fecaf268bde47d15",
+  "manifestSize": 38174
 }
