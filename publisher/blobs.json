@@ -137,6 +137,12 @@
     "sha256": "a991132671343ac798a370c53a9ff84c03fcf4742f638f8811df650b221b7c60",
     "compression": "brotli"
   },
+  "064b61e0cbf566eb5635bacbc82db0f4bc869727f264295f3e8a0ce7b5bc2c1a": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/064b61e0cbf566eb5635bacbc82db0f4bc869727f264295f3e8a0ce7b5bc2c1a.br",
+    "size": 743,
+    "sha256": "afeb350dcf09ce721facd3e3bf3bf8e5725e06b4f47a55bb7a8522da70340ce5",
+    "compression": "brotli"
+  },
   "0695c5ddff3dab7e3daab877bc23f3cd93249c5805e99108bcdc55edad97c017": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.7/0695c5ddff3dab7e3daab877bc23f3cd93249c5805e99108bcdc55edad97c017.br",
     "size": 1344,
@@ -179,10 +185,22 @@
     "sha256": "e227e105788d9735f58965318241095799c94ac53730068ac607bb7cd1fa5254",
     "compression": "brotli"
   },
+  "0804b061eff494fc2f96dea310fe0753c29ab2a2200ee19ee2870c68479fdc5e": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/0804b061eff494fc2f96dea310fe0753c29ab2a2200ee19ee2870c68479fdc5e.br",
+    "size": 162113,
+    "sha256": "f97025ade612e9ca64a90a6f07d420d75b321888b522b74a1da082f733e233f7",
+    "compression": "brotli"
+  },
   "086967c6ee239d75bf3b148a57b47ba48d7b87f28a09b46f68844dc32f89dad2": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612010830/086967c6ee239d75bf3b148a57b47ba48d7b87f28a09b46f68844dc32f89dad2.br",
     "size": 48624,
     "sha256": "18c7e4c4a7cbdab5951b00e81309569a549849a07fc8319c39af24a0c376cb2e",
+    "compression": "brotli"
+  },
+  "08ab2fd142641aa1c8a19cfcdce5fb6a83decb43857163399ae11a8cb2825a81": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/08ab2fd142641aa1c8a19cfcdce5fb6a83decb43857163399ae11a8cb2825a81.br",
+    "size": 1562527,
+    "sha256": "aceb224dd459fb268805b80be5e245a38ca9811effc747d848db3c68d0af4876",
     "compression": "brotli"
   },
   "08fe7f8cfd01a640d38d59eb793c6b17414673de3c4c78056e7fe3ca72861ae0": {
@@ -617,6 +635,12 @@
     "sha256": "128f7360c341cceae10f906d589ea889ff3dfd337950eda3d8e72780097f5317",
     "compression": "brotli"
   },
+  "19972591e7687b14c81ad5420159ab1abf006f303d3237764eb9ff4f18592ffa": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/19972591e7687b14c81ad5420159ab1abf006f303d3237764eb9ff4f18592ffa.br",
+    "size": 8099,
+    "sha256": "3c6bf5bdd96bdc7913139d735f6fe41140d00ab9a89c68df993d1442c4bf9b91",
+    "compression": "brotli"
+  },
   "19d41742abc9ec8e49fc7e579b7706f1d604756b7e4bf447ca6dbe1ab763d68f": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202611302224/19d41742abc9ec8e49fc7e579b7706f1d604756b7e4bf447ca6dbe1ab763d68f.br",
     "size": 817002,
@@ -717,6 +741,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.0/1c3e794a98172191a91a0a50d2c79bb68f7583067567f75f831647a22ac0d036.br",
     "size": 1781717,
     "sha256": "97ff3ac8f82e768b159ac237be3ef5db95d682a2c006aa00f2ec09075f7f00bc",
+    "compression": "brotli"
+  },
+  "1c497f47fe057a3b6ac35c6feb6049bc65b11c6fc477545e7d6bba471318cb9f": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/1c497f47fe057a3b6ac35c6feb6049bc65b11c6fc477545e7d6bba471318cb9f.br",
+    "size": 57073,
+    "sha256": "5cd35dd8b8cd7bb6821233ac30e02ba85dc24df4c78c4d9505e3e1517e9b8c01",
     "compression": "brotli"
   },
   "1c5e2c55bad718cd28e591f26fb26c165ef7d74454946d0b9b292a55e6304438": {
@@ -1889,6 +1919,12 @@
     "sha256": "7e62e8e2bcb67817f88cc0b91f81b78eb6143d9ba3938dedf6f293bd5d1e772a",
     "compression": "brotli"
   },
+  "3ff3ef8aaed05d18642bcb3305e89c6d65f7d203a207e7b33e6c0af1419de697": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/3ff3ef8aaed05d18642bcb3305e89c6d65f7d203a207e7b33e6c0af1419de697.br",
+    "size": 1050796,
+    "sha256": "face012c181478ccc57a315b612806284b3fd30e7c30f1ca62ec10d9d0e5206a",
+    "compression": "brotli"
+  },
   "405c727e9e4385e3de65426c742cd0ad57157a6fda54972774fdbeb905c51840": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.0/405c727e9e4385e3de65426c742cd0ad57157a6fda54972774fdbeb905c51840.br",
     "size": 43948,
@@ -2477,6 +2513,12 @@
     "sha256": "22ddfcb2b65022e899247b71a2335a345f0b5cbd2d43b4772d296121d945b0a3",
     "compression": "brotli"
   },
+  "4f6ce9f4473dd24a3e652d2a28f26583e6cb8429501f796e638d6ff0d5bda25e": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/4f6ce9f4473dd24a3e652d2a28f26583e6cb8429501f796e638d6ff0d5bda25e.br",
+    "size": 231411,
+    "sha256": "bee3c17c1457abb157587d307622a0c92d0fe7bfb4f7bd674b3ee580275b923d",
+    "compression": "brotli"
+  },
   "4fa1fdac3ca078b0f4e93c31517adea5b7fb88332a9491e25d48699ed0b4643e": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202611302337/4fa1fdac3ca078b0f4e93c31517adea5b7fb88332a9491e25d48699ed0b4643e.br",
     "size": 162077,
@@ -2589,6 +2631,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.6/5398c3b77956b5ff6c13e1d590ed04327359dbb6dc22fc90c12f697a8ddc265c.br",
     "size": 46409,
     "sha256": "e05f46850867298321423930882492608985e9a7e674d6c607476c5d003dace7",
+    "compression": "brotli"
+  },
+  "53ac805a582265135cb6b5a7b44d0715584e84858a33b3b3dfa6b36f70be4252": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/53ac805a582265135cb6b5a7b44d0715584e84858a33b3b3dfa6b36f70be4252.br",
+    "size": 48664,
+    "sha256": "2603caef064ff855f81d393c904479a850e219b12f13c4cead0e7c618bd991f9",
     "compression": "brotli"
   },
   "53daadbc4ff79efd2e43ed7d7ceaee4e3c6acdf0896246739c575578bb3d6650": {
@@ -3077,6 +3125,12 @@
     "sha256": "00f8f1c38e36d90763f4fb1606a9ee6b09feb2dcfe7e0c3b8777f585290b4c02",
     "compression": "brotli"
   },
+  "62616b6c0d4004a272e795119724ed215a09674c831699d734ffdb18348fe58f": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/62616b6c0d4004a272e795119724ed215a09674c831699d734ffdb18348fe58f.br",
+    "size": 101934907,
+    "sha256": "67fc2f91c01db606eb8d8bba7d7ffd8ec40d4c9fd61c20a57d6e23540bb58419",
+    "compression": "brotli"
+  },
   "62c5dc8b3ddb50e5720778b7665f9e31d73b072122ac97d17a0a4188142723b6": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1/62c5dc8b3ddb50e5720778b7665f9e31d73b072122ac97d17a0a4188142723b6.br",
     "size": 12018,
@@ -3269,6 +3323,12 @@
     "sha256": "6748bdc581806d0689eb08ec5cdcd6829b22b1690e9d4f94f09c29325da460e9",
     "compression": "none"
   },
+  "67604bc0b5d362bb5881587f14b88eae18dc219c3815007ec99cf43b2e563f83": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/67604bc0b5d362bb5881587f14b88eae18dc219c3815007ec99cf43b2e563f83.br",
+    "size": 736,
+    "sha256": "5c001030d802ab3be69dc9936b8a5e9edf13c8d7b8a9cba13283bc45a172a36f",
+    "compression": "brotli"
+  },
   "67d14aeaf362bafff0b5a056a2f3489b9eb07ef86d182d9814b2124df729f7e5": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.6/67d14aeaf362bafff0b5a056a2f3489b9eb07ef86d182d9814b2124df729f7e5.br",
     "size": 319286,
@@ -3327,6 +3387,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612042208/699e32a7171c067789431cf2f193aefad6ca65c8a2299d3cc74ae42b2a388128.br",
     "size": 6611582,
     "sha256": "585c9971a1cad1d11d1e44700de2fed94ca64d47c11d6a9500f873666ef571a3",
+    "compression": "brotli"
+  },
+  "69ae5198bf1c3a2fa379603dfac45bc6d8285247b70a26ae61ab7cefb85f9fb5": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/69ae5198bf1c3a2fa379603dfac45bc6d8285247b70a26ae61ab7cefb85f9fb5.br",
+    "size": 816897,
+    "sha256": "629ff02981b4ac97ff5fb889f21a97daae3ee5b19e3af097160d07d56ceb9182",
     "compression": "brotli"
   },
   "69b649661bcae6acab660f39a9fe1a811592a7e6240b22757a964e6d7f9205c3": {
@@ -3501,6 +3567,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.9/6f5d540a1495d1691b0a1dbe5e35ea358ed432b6e8b24e0ca2904471d5f5257e.br",
     "size": 1050483,
     "sha256": "1971500b8b4a4fd8dec9ac8af476b32e43800effa23e19e0f09ecabc2f2174f3",
+    "compression": "brotli"
+  },
+  "6f770d98486317a6404e525b522415129e1ecc2a61eb478fb273b1f0349da9f0": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/6f770d98486317a6404e525b522415129e1ecc2a61eb478fb273b1f0349da9f0.br",
+    "size": 1690470,
+    "sha256": "aec4c6d6a44190c8b783f70612052e20ea79416310de4118e55f7d84babb4772",
     "compression": "brotli"
   },
   "6f92758e9138534520a0b82f8e142143570991fcb23aef3f3eaaa3a4c4f6cd95": {
@@ -3767,6 +3839,12 @@
     "sha256": "bccbcb555ad40755ef90526a69642001b70085ca018939edf55678fae530eb2e",
     "compression": "brotli"
   },
+  "764a38b4c92094125b8d9ccd7d1d8012e7064b082df023b6b679ea6d02b04548": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/764a38b4c92094125b8d9ccd7d1d8012e7064b082df023b6b679ea6d02b04548.br",
+    "size": 61993,
+    "sha256": "9894e94bf2bc436303df3d5f93f260695d69b98aaa581d5fbfc09973a890e967",
+    "compression": "brotli"
+  },
   "765f32bc4325f7a9e80136bba04b7a80add9881ca07a6857ed0d7134bf471ddd": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612062331/765f32bc4325f7a9e80136bba04b7a80add9881ca07a6857ed0d7134bf471ddd.br",
     "size": 231421,
@@ -3953,6 +4031,12 @@
     "sha256": "7b2251c7b0c539931ff45e4fc80a71f103dac2f4fd2d0ddeb330fdce3a498fbc",
     "compression": "brotli"
   },
+  "7ce7694ba46ef167e5e8c8245700574e779f5e6ec3ef11e99a7dba75585e5956": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/7ce7694ba46ef167e5e8c8245700574e779f5e6ec3ef11e99a7dba75585e5956.br",
+    "size": 105190464,
+    "sha256": "3482b94438e37fafd783c1b6ce4f097867dad71ad487062b2761b04284dae731",
+    "compression": "brotli"
+  },
   "7d4f31f605aa0abec043968c7b8ef8b25dcc43efb1ed3eec590f67dda5e48858": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.8/7d4f31f605aa0abec043968c7b8ef8b25dcc43efb1ed3eec590f67dda5e48858.br",
     "size": 50366,
@@ -4041,6 +4125,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-1.0.0/7fcc7078f244ab3a5e8549a8acd2905b71aa8a31dda917ab60817c5b13924d64.br",
     "size": 15982,
     "sha256": "d940118f2eeed5ad3204c2a261cb071c7daf57a9149acf79d120fbafc2a4f024",
+    "compression": "brotli"
+  },
+  "7ffa6fc3f9a37f14c54eeaf481e9d91ccc19c2d6c9a2405600717b945d6dbaaf": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/7ffa6fc3f9a37f14c54eeaf481e9d91ccc19c2d6c9a2405600717b945d6dbaaf.br",
+    "size": 117,
+    "sha256": "8deb802de330c6145e822c1b7e13bb01086e27dee681096efeb61fde54f8458d",
     "compression": "brotli"
   },
   "8000500f0eda5584d52d78cc44b4eb745d6d69c72730d2be33c75cf5345d0f2c": {
@@ -4209,6 +4299,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.9/85a20bb31e853deef5ed00aaa12dd3d48dd02efc5eaad4e5d6a0cfdd1019d978.br",
     "size": 488486,
     "sha256": "b47a99c132f829c397bd3b7b2d75ff4b67996c52b587f507fc10b96392d809cc",
+    "compression": "brotli"
+  },
+  "85a68903b836ac3ca6cacdd8441218edf953ddd211bc7041f8559c2f2c1f52bc": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/85a68903b836ac3ca6cacdd8441218edf953ddd211bc7041f8559c2f2c1f52bc.br",
+    "size": 904971,
+    "sha256": "4e231ca7ab8cbc9e8f1befca1e4383317b49d51d1d3f7a1a64c20630eba0f274",
     "compression": "brotli"
   },
   "85d3a26ba22560b0bca2a27d41b9570e0cc98e18104ab4a7b596719c4d6facc2": {
@@ -4889,6 +4985,12 @@
     "sha256": "186ee4a9cdd8fae6a954b8d85f32e1dcbe782374c1edf45adea893240996adc1",
     "compression": "brotli"
   },
+  "993f8e1b8ee9fc4bb1a00eba26355a1155d1cfc3644680949614b4443142edc8": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/993f8e1b8ee9fc4bb1a00eba26355a1155d1cfc3644680949614b4443142edc8.br",
+    "size": 57616,
+    "sha256": "83aeac26a1aeadd70c0012a1be79bef0017ed34e7186e45d023d382f7b299af6",
+    "compression": "brotli"
+  },
   "996a68065c81063164e307182f1ffc5160f1e604c4f6152b73429c44cb6228e9": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-1.0.0/996a68065c81063164e307182f1ffc5160f1e604c4f6152b73429c44cb6228e9.br",
     "size": 1232465,
@@ -4919,10 +5021,22 @@
     "sha256": "bf99bccc22d394431e3fa8599f59aa58afee5e8540d0758702e4fba6961aa0b1",
     "compression": "brotli"
   },
+  "9adcd3fb03f154f4adef8b2e9f79369831fa123849f709dc3bb1544085291b67": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/9adcd3fb03f154f4adef8b2e9f79369831fa123849f709dc3bb1544085291b67.br",
+    "size": 2399555,
+    "sha256": "e6467b5eff804197f226d9e60f97991e09484af2ceddc3d957d81a25683bfa4d",
+    "compression": "brotli"
+  },
   "9adfd00ff6aa8ddcd729f77480535ba216fc54da473dcd3b08fdd85f5845e7ac": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.3/9adfd00ff6aa8ddcd729f77480535ba216fc54da473dcd3b08fdd85f5845e7ac.br",
     "size": 1050016,
     "sha256": "e67d76a750ed7862e0050fe9e7614e1ce30215566f8cfff3f3b69ab3db2e2d76",
+    "compression": "brotli"
+  },
+  "9b09a2ac5c7b4d2e7941967630aad1742bd92e6758b6108cfbf1975198df4d40": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/9b09a2ac5c7b4d2e7941967630aad1742bd92e6758b6108cfbf1975198df4d40.br",
+    "size": 8724,
+    "sha256": "a00ccbdc07455b6c17b6c6b999b53870e348facb32b084eb117fe5a54af498b4",
     "compression": "brotli"
   },
   "9b9871925bb1f5baf5395d589df2d9037ca3fa745fd94b0021078b92ad597892": {
@@ -5079,6 +5193,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.6/a085feb9a0e77fa3b0b5bf514ffa12f3bbb58a4b1082b98a563f485c219b44d7.br",
     "size": 2600,
     "sha256": "a6fb614b975e76b3993de069502ab45cbc56a6135da85d97a1cd8f16345cdcab",
+    "compression": "brotli"
+  },
+  "a0aac4b8da15b95b1f558a3a92e84c6ddb905480d93d66e1dc1597c30880545b": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/a0aac4b8da15b95b1f558a3a92e84c6ddb905480d93d66e1dc1597c30880545b.br",
+    "size": 3567726,
+    "sha256": "6ba1ad1a1cc5d71298ec7f1b99214a78db6fc49145d51520a90835620de1fe47",
     "compression": "brotli"
   },
   "a0adcb533d59299b2a4dc6a265c1c506cc9aa4c0a9dc8760e9d131ba0ab48427": {
@@ -5303,6 +5423,12 @@
     "sha256": "4adb324f42670fbbf3af36a34b3790ba5d3e56621d1b8e55800829539f90af8f",
     "compression": "brotli"
   },
+  "a750ca7439d2ed982e80c9ab6db4a34172d85983e1c517d7aa2af592b0459e05": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/a750ca7439d2ed982e80c9ab6db4a34172d85983e1c517d7aa2af592b0459e05.br",
+    "size": 880220,
+    "sha256": "fd1a71e5956ec3095390e60ac411835c3c6d8f9698058fccc5b326a71d1e5900",
+    "compression": "brotli"
+  },
   "a75342b4efa8b073e10d1207b6d6fd3bcf5242915297c7b85c1fb6a8f53ef336": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-1.1.0-beta.1/a75342b4efa8b073e10d1207b6d6fd3bcf5242915297c7b85c1fb6a8f53ef336.br",
     "size": 63620,
@@ -5409,6 +5535,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1/ab1a79478f72689e28674aedeb9be50ef7d71eb8e958d5bcbd11d19e9d187621.br",
     "size": 57646,
     "sha256": "31869acfb504b10f0fb171caeefb2c5ff3e6ce2c9889b75f0d1d2984021be525",
+    "compression": "brotli"
+  },
+  "ab3da9dcec5b20d877a8c8c28fbc67bdc9e9604f4704d8b84680ff144753c2e2": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/ab3da9dcec5b20d877a8c8c28fbc67bdc9e9604f4704d8b84680ff144753c2e2.br",
+    "size": 54309,
+    "sha256": "8e769cba8e2a8e028ec42b847ca224c43eae89977e3b66376b87c1c66cd2f2f7",
     "compression": "brotli"
   },
   "ab8fcc8c69269aaf98f7cc419fc0f81af7277f560e8d3d8223aaad8d0de35466": {
@@ -5523,6 +5655,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612062331/aee2073f66c0c7f3fbdeacad7c1687edcfc788ca9d12856e0ae6bc53107d4360.br",
     "size": 57634,
     "sha256": "b008820f50f55511cf2712b261c65bea746890517bd0906c032cafce1530e241",
+    "compression": "brotli"
+  },
+  "af4283ee9a6602405574981138d375fb1331bb3320173a64f81f6e0ec29c02c2": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/af4283ee9a6602405574981138d375fb1331bb3320173a64f81f6e0ec29c02c2.br",
+    "size": 188067,
+    "sha256": "12f7b2d829ac3c713ff9e1b9ada07b61f77f90e8734a5daf7f72bcced2d674d5",
     "compression": "brotli"
   },
   "afcfd6c166fe0d59f45cc6363082806f6a7ea8ceed9dc6c75eec9fd79ccb5717": {
@@ -5735,6 +5873,12 @@
     "sha256": "f718809201bf88e36d05a651f1616a3684371dcb3a0c734898b64a6527426aee",
     "compression": "brotli"
   },
+  "b754ce72df5bfcd0049f19ae00359baa66028f577f91474218bb0b5c3dfe9b2c": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/b754ce72df5bfcd0049f19ae00359baa66028f577f91474218bb0b5c3dfe9b2c.br",
+    "size": 256657,
+    "sha256": "dab7fb206fd0ffa7ae5af74ba30d82a32ba5a4b86046977261c40f8a1521f5dd",
+    "compression": "brotli"
+  },
   "b784a1fb9ccbf11fbe3624488604e83c45b5fc51b66d2034157d23effd5b528c": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1/b784a1fb9ccbf11fbe3624488604e83c45b5fc51b66d2034157d23effd5b528c.br",
     "size": 728932,
@@ -5751,6 +5895,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-1.0.0/b80ecbf40cc6ff41394d6536ae39de6dd41995078e9892e7f228d1d276984220.br",
     "size": 24024,
     "sha256": "6062b752b0bad6ac15a93f2d0cc96f500b3eb94ec2a227277a7b99863bc67d19",
+    "compression": "brotli"
+  },
+  "b853f0ce3e9b0199523bc7503f7d83bdb53cab82c9a7c19597e02ebc6f8a8b68": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/b853f0ce3e9b0199523bc7503f7d83bdb53cab82c9a7c19597e02ebc6f8a8b68.br",
+    "size": 322307,
+    "sha256": "2671217558f9b3059ecba83da46907a6787492fdda5c703e869ab9fb74a6acc8",
     "compression": "brotli"
   },
   "b89440c15c39629942fc4073ed278367b6d39f1a8e57ba79344ab1c52e857820": {
@@ -6557,6 +6707,12 @@
     "sha256": "ef494e6d5ad7080575d860fdcb2cd51b328d1bc6f69a7c217ee92e5b832b0a82",
     "compression": "brotli"
   },
+  "ce73a5cdd3e3ae3b6613492bd57f63217fd36bfe0f39b2e4d4b6b7f25291473c": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/ce73a5cdd3e3ae3b6613492bd57f63217fd36bfe0f39b2e4d4b6b7f25291473c.br",
+    "size": 444,
+    "sha256": "98d16aca5e155f74610137db3f16a9f26b75595466f01bcd80ec4bbffa90e43f",
+    "compression": "brotli"
+  },
   "cebbe5b3372e0dbf86b494067b78f8f9cb5a4a88d935310c9a8de54e8f3e6d35": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1/cebbe5b3372e0dbf86b494067b78f8f9cb5a4a88d935310c9a8de54e8f3e6d35.br",
     "size": 256443,
@@ -6699,6 +6855,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.8/d2d5c2ffa1603abb61effb839a487221de94379d18e6b8d633554b23f7530457.br",
     "size": 375090232,
     "sha256": "96f2f3324b7f4190b6920856ac89062265f98d957f1ed81732463a4b3ca06a59",
+    "compression": "brotli"
+  },
+  "d2f0b0c9859c46ab00173bc7c62c9d90ea5baf700e16a88c4cad5d1a674c1c12": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/d2f0b0c9859c46ab00173bc7c62c9d90ea5baf700e16a88c4cad5d1a674c1c12.br",
+    "size": 400902,
+    "sha256": "b98f9d95c03228b0aaa0be9866b0c59434b96f26edfe592bc37a16b18b64540c",
     "compression": "brotli"
   },
   "d318404e4d0ce1b82076d7a9a9af57a3d2534ebe6f52d6668634d3a83341bdee": {
@@ -6953,6 +7115,12 @@
     "sha256": "4f090bf9a0e255c69e5cdb925b36c126228da6cbfcc2eeb749563352efd04fae",
     "compression": "brotli"
   },
+  "da808825dbe6b6c23d4cb25be6ab9c1c97627a84cd8269e725656a2a2a91e587": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/da808825dbe6b6c23d4cb25be6ab9c1c97627a84cd8269e725656a2a2a91e587.br",
+    "size": 597676,
+    "sha256": "a591f398a6a6f938858dbc29bb37402ffea31b018c553da39d179c448cb2a0d9",
+    "compression": "brotli"
+  },
   "da897a9730463e9d2ee350c684586048d9b255e204587889a4ebf970df09d5df": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-1.0.0/da897a9730463e9d2ee350c684586048d9b255e204587889a4ebf970df09d5df.br",
     "size": 27388,
@@ -7071,6 +7239,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1/dd8f3f91362a9e48de2adde37596d17971829c73b27c94f4d5baf51e555b665c.br",
     "size": 95682,
     "sha256": "070d2902dc70f384a465283811b0d6d5bde88999db8b8ca9387bec1ee5ebd375",
+    "compression": "brotli"
+  },
+  "dd97be04fd437659ef723934f48e132d1471863007451cf8e0caf98cc3763f5f": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/dd97be04fd437659ef723934f48e132d1471863007451cf8e0caf98cc3763f5f.br",
+    "size": 11909,
+    "sha256": "162c239ac4dcf8c02815827d3e308db47d43a40b49ecbaed33f4f69ecf461d0d",
     "compression": "brotli"
   },
   "dd9b751ad998e71c091417e670d2988445b9cbf57065bde721f4df1fa3c3302b": {
@@ -7433,6 +7607,12 @@
     "sha256": "9b4fdd3432b0f05447a4dee00a9f130e8060b6d7420e35763e2a27bb0f6424b1",
     "compression": "brotli"
   },
+  "eaeaf596ed1ae8f44cecbf9c5069afb8bec51eb50f2541c8e120d58736500629": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/eaeaf596ed1ae8f44cecbf9c5069afb8bec51eb50f2541c8e120d58736500629.br",
+    "size": 1206741,
+    "sha256": "3964c7a5c61a5a3f974cfc67b6dd115dded3e5fcc0ad623e4d5632d788b35d28",
+    "compression": "brotli"
+  },
   "eb0f00956ec3e1f83d492ee110ca417045884afc54d0e67a073d5e25489c4ff1": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.8/eb0f00956ec3e1f83d492ee110ca417045884afc54d0e67a073d5e25489c4ff1.br",
     "size": 5158806,
@@ -7491,6 +7671,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1/ecb2fb67aee88d2e32d360d4767effb73939889d2a2c83bc8cc3caa440f4735d.br",
     "size": 8723,
     "sha256": "d8edafe50a01599a2ee7c0b7ca927011265040dd96fff4593149106e9338bcd5",
+    "compression": "brotli"
+  },
+  "ecf7a6c23181f839486ea1717322125820a102d5c77a2d126a6b866a38c5a891": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/ecf7a6c23181f839486ea1717322125820a102d5c77a2d126a6b866a38c5a891.br",
+    "size": 23220,
+    "sha256": "d9036c9b29e0c938bebf48ba4f0f85dccfb1ba79de9b842245d5c7ed211bb25c",
     "compression": "brotli"
   },
   "ed7ee3b0a264b9dd48ca2535f2d1d643a2ee561937e8a7d064e7a48f614fc6fd": {
@@ -7607,6 +7793,12 @@
     "sha256": "1729b93684f29603990014f90d35002705f23d73bdabbdc24fb208f7495dd00d",
     "compression": "brotli"
   },
+  "f03beee5c7e41831b417a34eebbaa76c006efb43627d2375175a6a09e5c99cf6": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/f03beee5c7e41831b417a34eebbaa76c006efb43627d2375175a6a09e5c99cf6.br",
+    "size": 6613678,
+    "sha256": "f8d1684b067531c83469acdf048319ecf29cfb1336fa470ff2fd10a78b6fe618",
+    "compression": "brotli"
+  },
   "f053728b81d50017bccece136f7cff3fcf7b1e7fa00830c18d80376c0af7d30c": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.8.7/f053728b81d50017bccece136f7cff3fcf7b1e7fa00830c18d80376c0af7d30c.br",
     "size": 64824,
@@ -7683,6 +7875,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612051626/f29051297bf6eacafe68584fcd1b78d0e43abe41039858466d0eb7502b19cf6a.br",
     "size": 169019,
     "sha256": "7348b8fb0fc2fa3dfac370c691bbcf3c0365cda0f4006c90ec9827f668dd500d",
+    "compression": "brotli"
+  },
+  "f2b4129beae4588ae5c2a084645b00c18bb744b66dc3c382a810b38f0375a11a": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/f2b4129beae4588ae5c2a084645b00c18bb744b66dc3c382a810b38f0375a11a.br",
+    "size": 4534,
+    "sha256": "99ace57f25b7514b6ab2924b52cb9ff62dbd96fba96d11a44571fe92c4bab2fe",
     "compression": "brotli"
   },
   "f2d93b04c6eaff5f454c20dbe21e1dafbfab904fc92bd3e2e572d53b3fcec154": {
@@ -7809,6 +8007,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.0/f746842aec1cea68eb77803955951765354b2b8943fc925b0829ef59b5f08104.br",
     "size": 344654467,
     "sha256": "0c34added00a254242ac00ed71e8faf111c765afaa3f0a868b5b1709e5f8a469",
+    "compression": "brotli"
+  },
+  "f788305bb99ebc59283404caad8879b8f5ac30cd96f328c8a49517cbee411c1d": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/f788305bb99ebc59283404caad8879b8f5ac30cd96f328c8a49517cbee411c1d.br",
+    "size": 168871,
+    "sha256": "f5440b29786bcfe8bcdcfb71aea08c45b6d4673dc91d5e40739b497ba03e046b",
     "compression": "brotli"
   },
   "f79018c26c84fce63c2d18083fb1f2324e92938bc57b8876ad37eec666634d39": {
@@ -8015,6 +8219,12 @@
     "sha256": "6af49e985dd76b3c7f568721af8147f6182dd036071ed92c52321a1f1e437ddc",
     "compression": "brotli"
   },
+  "fd545638c45d6dc918d50ac7a74c78f0d62f9b27573c23c915b42616cb594831": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/fd545638c45d6dc918d50ac7a74c78f0d62f9b27573c23c915b42616cb594831.br",
+    "size": 16182,
+    "sha256": "e74c9080823ae9d4a2d3c08b867ee1588ea3ed3515211baa62c360f8d05c36c0",
+    "compression": "brotli"
+  },
   "fd64854da021e925907b9c469584650c79dddb552f03f4916214114a428b438a": {
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-1.0.0/fd64854da021e925907b9c469584650c79dddb552f03f4916214114a428b438a.bin",
     "size": 19,
@@ -8025,6 +8235,12 @@
     "url": "https://github.com/DizerPaul/game-releases/releases/download/game-1.0.0/fd67abc4c4af10affbcd42fd68a2a7bc361b26714afe6965d4d0d139459d8297.br",
     "size": 10557,
     "sha256": "1d17cd8976f2dc144c79dd16956754d48afb713d71588a22f6d2d3ab21f8b513",
+    "compression": "brotli"
+  },
+  "fd6a4b28445bad6470703ffc80f81137b10394c25f120ba60fbd49020dd1bd00": {
+    "url": "https://github.com/DizerPaul/game-releases/releases/download/game-0.9.1-coop.202612071957/fd6a4b28445bad6470703ffc80f81137b10394c25f120ba60fbd49020dd1bd00.br",
+    "size": 24756912,
+    "sha256": "a90daf73b11dabd92f0dacd00684b9f78327b7147730be39c1b880e2f710e1a8",
     "compression": "brotli"
   },
   "fd75afa680977c870b8349870ad5fd17d33a0fee988f6b44ce16c47f322b59c5": {
