@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-03T15:33:33Z",
+  "updatedAt": "2026-12-30T22:47:57Z",
   "channel": "paulDizerGames",
   "posts": [
     {
@@ -17,7 +17,7 @@
         }
       ],
       "link": "https://t.me/paulDizerGames/30",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         30
       ]
@@ -48,7 +48,7 @@
         }
       ],
       "link": "https://t.me/paulDizerGames/27",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         27,
         28,
@@ -70,7 +70,7 @@
         }
       ],
       "link": "https://t.me/paulDizerGames/26",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         26
       ]
@@ -89,7 +89,7 @@
         }
       ],
       "link": "https://t.me/paulDizerGames/25",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         25
       ]
@@ -101,7 +101,7 @@
       "entities": [],
       "images": [],
       "link": "https://t.me/paulDizerGames/24",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         24
       ]
@@ -120,7 +120,7 @@
         }
       ],
       "link": "https://t.me/paulDizerGames/23",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         23
       ]
@@ -220,7 +220,7 @@
         }
       ],
       "link": "https://t.me/paulDizerGames/22",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         22
       ]
@@ -258,7 +258,7 @@
         }
       ],
       "link": "https://t.me/paulDizerGames/20",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         20
       ]
@@ -351,7 +351,7 @@
       ],
       "images": [],
       "link": "https://t.me/paulDizerGames/19",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         19
       ]
@@ -438,7 +438,7 @@
       "entities": [],
       "images": [],
       "link": "https://t.me/paulDizerGames/17",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         17
       ]
@@ -457,7 +457,7 @@
         }
       ],
       "link": "https://t.me/paulDizerGames/16",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         16
       ]
@@ -469,7 +469,7 @@
       "entities": [],
       "images": [],
       "link": "https://t.me/paulDizerGames/15",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         15
       ]
@@ -519,7 +519,7 @@
         }
       ],
       "link": "https://t.me/paulDizerGames/12",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         12
       ]
@@ -531,7 +531,7 @@
       "entities": [],
       "images": [],
       "link": "https://t.me/paulDizerGames/11",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         11
       ]
@@ -555,7 +555,7 @@
       "entities": [],
       "images": [],
       "link": "https://t.me/paulDizerGames/9",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         9
       ]
@@ -567,7 +567,7 @@
       "entities": [],
       "images": [],
       "link": "https://t.me/paulDizerGames/8",
-      "edited": false,
+      "edited": true,
       "messageIds": [
         8
       ]
